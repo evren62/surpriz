@@ -137,7 +137,24 @@ Videoyu İzle ❤️
 `;
 
 setTimeout(()=>{
-typeWriter("Merhaba akıllı bıdığım ❤️",document.getElementById("text"),80);
+const text=document.getElementById("text");
+
+typeWriter("Merhaba akıllı bıdığım... ❤️",text,80);
+
+setTimeout(()=>{
+text.innerHTML="";
+typeWriter("Bugün senin için küçük bir sürpriz hazırladım. 🎁",text,80);
+},3500);
+
+setTimeout(()=>{
+text.innerHTML="";
+typeWriter("Umarım bunu izlerken yüzünde kocaman bir gülümseme oluşur. 🥹❤️",text,80);
+},8000);
+
+setTimeout(()=>{
+text.innerHTML="";
+typeWriter("Hazırsan... Seni bekleyen hediyeye dokun. ❤️",text,80);
+},13000);
 
 const btn=document.getElementById("videoBtn");
 btn.style.opacity=1;
